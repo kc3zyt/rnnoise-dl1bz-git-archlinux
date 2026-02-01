@@ -8,11 +8,10 @@ arch=($CARCH)
 url="https://github.com/dl1bz/${pkgname%-dl1bz-git}"
 license=(BSD-3-Clause)
 depends=(glibc)
-makedepends=(git)
+makedepends=('git' 'wget')
 conflicts=(${pkgname%-dl1bz-git})
 provides=(${pkgname%-dl1bz-git})
 source=("git+$url.git")
-makedepends=('wget')
 sha256sums=('SKIP')
 
 pkgver() {
