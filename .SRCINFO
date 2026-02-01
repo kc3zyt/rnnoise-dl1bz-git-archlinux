@@ -1,0 +1,15 @@
+pkgbase = rnnoise-dl1bz-git
+        pkgdesc = A noise suppression library based on a recurrent neural network
+        pkgver = _r160.gbd495f7
+        pkgrel = 1
+        url = https://github.com/dl1bz/rnnoise
+        arch = x86_64
+        license = BSD-3-Clause
+        makedepends = git
+        depends = glibc
+        provides = rnnoise
+        conflicts = rnnoise
+        source = git+https://github.com/dl1bz/rnnoise.git
+        sha256sums = SKIP
+
+pkgname = rnnoise-dl1bz-git
