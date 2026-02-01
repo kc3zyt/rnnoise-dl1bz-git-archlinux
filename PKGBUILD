@@ -12,6 +12,7 @@ makedepends=(git)
 conflicts=(${pkgname%-dl1bz-git})
 provides=(${pkgname%-dl1bz-git})
 source=("git+$url.git")
+makedepends=('wget')
 sha256sums=('SKIP')
 
 pkgver() {
